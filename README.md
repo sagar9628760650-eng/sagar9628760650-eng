@@ -93,9 +93,9 @@ A beautiful wedding website designed to share wedding details with an elegant an
 🔗 **Live Demo:** https://sagar9628760650-eng.github.io/wedding/
 
 
-- 🔐 [Login Page](https://github.com/sagar9628760650-eng/login-page)
-- 🌐 [GL Login Page](https://github.com/sagar9628760650-eng/gl-loginpage)
-- 🎨 [Login Pages](https://github.com/sagar9628760650-eng/login-pages)
+
+- 🌐 [GL Login Page](https://sagar9628760650-eng.github.io/colleg-registration-/)
+
 - 🟨 [Node.js](https://github.com/sagar9628760650-eng/node.js)
 
 👉 [Explore All My Repositories](https://github.com/sagar9628760650-eng?tab=repositories)
