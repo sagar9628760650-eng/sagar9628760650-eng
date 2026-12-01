@@ -74,7 +74,7 @@ A beautiful wedding website designed to share wedding details with an elegant an
 **Features:**
 - 💒 Wedding-themed website design
 - 🎨 Attractive and elegant user interface
-- 📱 Responsive website layout
+- 🌐 Responsive website layout
 - 💌 Wedding details and celebration experience
 
 <p align="center">
@@ -88,44 +88,27 @@ A beautiful wedding website designed to share wedding details with an elegant an
 
 ---
 
-### 🎮 3. Game Jungle — Children's Android Game
 
-An Android game project designed to make learning fun and interactive for children.
 
-**Features:**
-- 🎮 Child-friendly gaming experience
-- 🧠 Fun mathematical learning
-- 🎨 Attractive interface
-- 📱 Android application (APK)
-- 🌟 Interactive learning experience
-
-<p align="center">
-<a href="https://github.com/sagar9628760650-eng/Math-Fun-Android">
-<img src="https://img.shields.io/badge/🎮_Explore_Game_Jungle-4A3428?style=for-the-badge"/>
-</a>
-<a href="https://github.com/sagar9628760650-eng/Math-Fun-Android">
-<img src="https://img.shields.io/badge/GitHub-Source_Code-black?style=for-the-badge&logo=github"/>
-</a>
-</p>
-
----
-
-### 🌴 4. SJ Jungle — Web Project
+### 🎮 4. SJ Jungle — Web Project
 
 A jungle-themed webpage designed to provide an engaging and attractive browsing experience.
 
 **Features:**
-- 🌴 Jungle-themed design
-- 🎨 Attractive user interface
-- 📱 Responsive webpage
+- 🎮 Jungle-themed design
+- 🧠 Fun mathematical learning
+- 🌐 Responsive webpage
+- 📱 Android application (APK)
 - 💻 Web-based experience
 - 🚀 Interactive design
+- 🌟 Interactive learning experience
+
 
 <p align="center">
 <a href="https://sagar9628760650-eng.github.io/Math-Fun-Android/">
 <img src="https://img.shields.io/badge/🌴_View_Live_Website-SJ_Jungle-228B22?style=for-the-badge"/>
 </a>
-<a href="YOUR_SJ_JUNGLE_GITHUB_LINK">
+<a href="https://github.com/sagar9628760650-eng/Math-Fun-Android">
 <img src="https://img.shields.io/badge/GitHub-Source_Code-black?style=for-the-badge&logo=github"/>
 </a>
 </p>
